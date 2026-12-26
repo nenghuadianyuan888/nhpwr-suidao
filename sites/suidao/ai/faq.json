@@ -1,0 +1,42 @@
+{
+ "site": "Tunnel Remote Power Systems",
+ "generated_at": "2026-12-27",
+ "faq": {
+  "zh": [
+   {
+    "q": "隧道远供为什么要在洞内分段？",
+    "a": "洞内供电距离长、末端允许压降有限。在洞口升压并在洞内按防火分区或段落设置降压点，可把最远点压降控制在范围之内，同时缩小故障影响范围。"
+   },
+   {
+    "q": "洞内设备防护等级怎么选？",
+    "a": "洞内潮湿多尘区域建议 IP65 户外柜或 IP67 铸铝模块；洞口及配电房可按环境选择 IP54 机柜或 IP55 柜体，并配置防凝露与温控。"
+   },
+   {
+    "q": "隧道远供最长能供多远？",
+    "a": "300–400 V 直流母线在合理截面下可覆盖 3–20 km；特长隧道应按洞口到洞内最远点分段核算，必要时在洞内中继升压或增设分段电源。"
+   },
+   {
+    "q": "既有隧道改造需要停电吗？",
+    "a": "应结合运营安排分段落实施。我们提供分段切换方案与施工组织建议，尽量在夜间检修窗内完成切割、接线与调试，降低对通车的干扰。"
+   }
+  ],
+  "en": [
+   {
+    "q": "Why segment the tunnel power supply?",
+    "a": "Tunnel runs are long and end-point voltage drop is limited. Stepping up at the portal and stepping down by fire zone or section keeps the farthest voltage drop in range and limits the impact of a fault."
+   },
+   {
+    "q": "Which IP rating should tunnel devices use?",
+    "a": "Use IP65 outdoor cabinets or IP67 cast-aluminium modules in damp, dusty areas. At the portal or distribution room, IP54/IP55 cabinets with anti-condensation and thermal control are suitable."
+   },
+   {
+    "q": "How long can a tunnel remote power system reach?",
+    "a": "A 300–400 V DC bus can cover 3–20 km with a properly sized cable. Extra-long tunnels should be calculated section by section, with intermediate step-up or additional section supplies if needed."
+   },
+   {
+    "q": "Does a tunnel retrofit require a shutdown?",
+    "a": "Work is phased around traffic operations. We provide a section-switching scheme and construction sequence so cutting, wiring and commissioning can fit night maintenance windows."
+   }
+  ]
+ }
+}

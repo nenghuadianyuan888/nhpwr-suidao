@@ -1,0 +1,710 @@
+[
+ {
+  "rel": "",
+  "lang": "zh",
+  "title": "隧道远距离供电_隧道远供电源_洞内分段降压方案-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/",
+  "lang": "zh",
+  "title": "隧道远供设备_产品中心_洞口与洞内远供设备-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/headend/",
+  "lang": "zh",
+  "title": "隧道远供局端设备_洞口升压电源发生器_模块化机架-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/headend/power-generator.html",
+  "lang": "zh",
+  "title": "隧道远供电源发生器_ZGY-SG系列_洞口集中升压-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/headend/modular-rack.html",
+  "lang": "zh",
+  "title": "隧道机房模块化远供电源_ZGY-RM系列_4U机架-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/transmission/",
+  "lang": "zh",
+  "title": "隧道远供隔离转换器_洞口户外隔离与配电-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/transmission/outdoor-isolation-converter.html",
+  "lang": "zh",
+  "title": "隧道洞口户外隔离转换器_ZGY-ITB系列_IP55双规格-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/terminal/",
+  "lang": "zh",
+  "title": "隧道远供末端设备_洞内远端机_终端智能电源转换柜-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/terminal/intelligent-conversion-cabinet.html",
+  "lang": "zh",
+  "title": "隧道末端智能电源转换柜_ZGY-ATS系列_洞内末端配电-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/terminal/remote-terminal.html",
+  "lang": "zh",
+  "title": "隧道远供远端机_ZGY-RT系列_洞内分段降压-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/outdoor/",
+  "lang": "zh",
+  "title": "隧道远供电源柜_洞口与洞内户外柜_防水模块-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/outdoor/smart-outdoor-cabinet.html",
+  "lang": "zh",
+  "title": "隧道智能室外远供电源柜_ZGY-OC系列_洞口与洞室-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/outdoor/integrated-outdoor-cabinet.html",
+  "lang": "zh",
+  "title": "隧道户外一体化远供电源柜_ZGY-OI系列_窄体IP65-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/outdoor/smart-distribution-cabinet.html",
+  "lang": "zh",
+  "title": "隧道综合智能配电远供柜_ZGY-PD系列_洞口集中配电-能华",
+  "type": ""
+ },
+ {
+  "rel": "products/outdoor/cast-aluminum-module.html",
+  "lang": "zh",
+  "title": "隧道防水远供电源模块_ZGY-M系列_IP67洞内安装-能华",
+  "type": ""
+ },
+ {
+  "rel": "solutions/",
+  "lang": "zh",
+  "title": "隧道远供方案_公路铁路地铁隧道与综合管廊-能华",
+  "type": ""
+ },
+ {
+  "rel": "solutions/highway-tunnel.html",
+  "lang": "zh",
+  "title": "隧道远距离供电方案_公路隧道与特长隧道分段远供-能华",
+  "type": ""
+ },
+ {
+  "rel": "solutions/rail-metro-tunnel.html",
+  "lang": "zh",
+  "title": "铁路地铁隧道远距离供电方案_区间与洞室设备远供-能华",
+  "type": ""
+ },
+ {
+  "rel": "solutions/utility-tunnel.html",
+  "lang": "zh",
+  "title": "综合管廊远距离供电方案_按防火分区集中远供-能华",
+  "type": ""
+ },
+ {
+  "rel": "solutions/tunnel-retrofit.html",
+  "lang": "zh",
+  "title": "运营隧道远供改造与增容方案_不停运分段实施-能华",
+  "type": ""
+ },
+ {
+  "rel": "selection/guide.html",
+  "lang": "zh",
+  "title": "隧道远供系统选型指南_四步算出洞口与洞内配置-能华",
+  "type": ""
+ },
+ {
+  "rel": "selection/voltage-drop.html",
+  "lang": "zh",
+  "title": "隧道远供压降计算_分段供电距离与线径计算-能华",
+  "type": ""
+ },
+ {
+  "rel": "selection/compare.html",
+  "lang": "zh",
+  "title": "隧道远供和本地取电区别_三种隧道供电方式对比-能华",
+  "type": ""
+ },
+ {
+  "rel": "selection/principle.html",
+  "lang": "zh",
+  "title": "隧道远供系统原理_洞口升压与洞内分段降压图解-能华",
+  "type": ""
+ },
+ {
+  "rel": "selection/faq.html",
+  "lang": "zh",
+  "title": "隧道远供常见问题FAQ_距离_防护_安装_故障-能华",
+  "type": ""
+ },
+ {
+  "rel": "cases/",
+  "lang": "zh",
+  "title": "隧道远供案例_公路隧道与综合管廊项目实录-能华",
+  "type": ""
+ },
+ {
+  "rel": "cases/highway-tunnel.html",
+  "lang": "zh",
+  "title": "公路隧道远距离供电案例_洞口升压与洞内分段配置-能华",
+  "type": ""
+ },
+ {
+  "rel": "cases/utility-tunnel.html",
+  "lang": "zh",
+  "title": "综合管廊远距离供电案例_按防火分区配置实录-能华",
+  "type": ""
+ },
+ {
+  "rel": "support/downloads.html",
+  "lang": "zh",
+  "title": "资料下载中心_隧道远供选型手册_说明书与图纸-能华",
+  "type": ""
+ },
+ {
+  "rel": "support/installation.html",
+  "lang": "zh",
+  "title": "隧道远供安装调试指南_接线图与验收要点-能华",
+  "type": ""
+ },
+ {
+  "rel": "support/inquiry-checklist.html",
+  "lang": "zh",
+  "title": "隧道远供选型询价清单_6项参数快速报价-能华",
+  "type": ""
+ },
+ {
+  "rel": "about/",
+  "lang": "zh",
+  "title": "关于能华_隧道远供设备厂家_济南能华机电设备有限公司-能华",
+  "type": ""
+ },
+ {
+  "rel": "about/factory.html",
+  "lang": "zh",
+  "title": "工厂与资质_隧道远供电源生产厂家_济南能华机电-能华",
+  "type": ""
+ },
+ {
+  "rel": "contact/",
+  "lang": "zh",
+  "title": "联系我们_隧道远供选型咨询与报价-能华",
+  "type": ""
+ },
+ {
+  "rel": "news/",
+  "lang": "zh",
+  "title": "新闻资讯_隧道远供技术文章与行业动态-能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-10/",
+  "lang": "zh",
+  "title": "隧道远距离供电：询价要提供哪些参数？6项资料清单_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-09/",
+  "lang": "zh",
+  "title": "隧道远供非标定制：怎么远程监控？RS485、告警与重启配置_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-08/",
+  "lang": "zh",
+  "title": "隧道远供质保：后期要扩容，主干线和回路怎么预留？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-07/",
+  "lang": "zh",
+  "title": "隧道远供招标：拓扑怎么布？点对点、集中供多点与分段比较_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-06/",
+  "lang": "zh",
+  "title": "隧道远供价格：防雷接地怎么做？SPD分级与IP等级选择_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-05/",
+  "lang": "zh",
+  "title": "隧道远供电源厂家：末端48V/220V怎么匹配？最低输入电压_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-04/",
+  "lang": "zh",
+  "title": "隧道远供对比：电缆截面怎么选？8km回路核算示例_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-03/",
+  "lang": "zh",
+  "title": "隧道洞口远供：局端容量选多大？并机与N+1配置说明_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-02/",
+  "lang": "zh",
+  "title": "隧道远供改造：负载怎么统计？同时率与20%余量的取法_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/daily-20261227-01/",
+  "lang": "zh",
+  "title": "管廊远供：压降怎么算？以5km、4.0kW为例_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s28/",
+  "lang": "zh",
+  "title": "隧道远供非标定制：隧道远供非标柜定制流程_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s27/",
+  "lang": "zh",
+  "title": "隧道远供质保：隧道远供设备交期与售后怎么约定？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s26/",
+  "lang": "zh",
+  "title": "隧道远供招标：隧道远供设备招标技术要求模板_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s25/",
+  "lang": "zh",
+  "title": "隧道远供价格：隧道远供设备报价由什么决定？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s24/",
+  "lang": "zh",
+  "title": "隧道远供电源厂家怎么选？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s23/",
+  "lang": "zh",
+  "title": "隧道远供对比：隧道远供和传统洞内配电比省在哪？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s22/",
+  "lang": "zh",
+  "title": "隧道洞口远供：隧道洞口照明与监控怎么集中取电？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s21/",
+  "lang": "zh",
+  "title": "隧道远供改造：运营隧道改造：不封道怎么加分段电源？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s20/",
+  "lang": "zh",
+  "title": "城市综合管廊远供怎么做？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s19/",
+  "lang": "zh",
+  "title": "铁路隧道远供：铁路与地铁隧道区间怎么远供？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s18/",
+  "lang": "zh",
+  "title": "公路隧道远供：公路隧道远距离供电怎么做？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s17/",
+  "lang": "zh",
+  "title": "隧道远供巡检：隧道远供日常巡检清单_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s16/",
+  "lang": "zh",
+  "title": "隧道远供故障排查：隧道远供故障怎么排查？6 类常见问题_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s15/",
+  "lang": "zh",
+  "title": "隧道远供防雷接地：洞内设备怎么防雷接地？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s14/",
+  "lang": "zh",
+  "title": "隧道远供防潮：隧道远供设备防潮防凝露怎么做？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s13/",
+  "lang": "zh",
+  "title": "隧道远供接线图：隧道远供系统接线图与洞内安装要点_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s12/",
+  "lang": "zh",
+  "title": "隧道远供备电：隧道远供要不要设备电或 UPS？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s11/",
+  "lang": "zh",
+  "title": "老隧道电压不够怎么办？改造增容 5 种办法_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s10/",
+  "lang": "zh",
+  "title": "隧道洞内设备功耗清单与同时率怎么取_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s09/",
+  "lang": "zh",
+  "title": "隧道远供电缆选择：隧道电缆怎么选？潮湿环境下的截面与敷设_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s08/",
+  "lang": "zh",
+  "title": "隧道远供分段：特长隧道怎么分段？每段多长、放几台远端机_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s07/",
+  "lang": "zh",
+  "title": "隧道远供压降计算：隧道供电距离与压降怎么算？分段计算+算例_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s06/",
+  "lang": "zh",
+  "title": "隧道远供选型：隧道远供系统怎么选？四步算出洞口与洞内配置_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s05/",
+  "lang": "zh",
+  "title": "隧道远供系统组成：隧道远供系统由哪些设备组成？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s04/",
+  "lang": "zh",
+  "title": "隧道远供防护等级：隧道远供的 IP 防护等级怎么选？IP54_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s03/",
+  "lang": "zh",
+  "title": "隧道直流远供和交流远供怎么选？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s02/",
+  "lang": "zh",
+  "title": "隧道远供分段：隧道远供为什么要在洞内分段降压？_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "news/s01/",
+  "lang": "zh",
+  "title": "隧道远距离供电是什么？洞口升压+洞内降压一篇讲清_隧道远供_能华",
+  "type": ""
+ },
+ {
+  "rel": "en/",
+  "lang": "en",
+  "title": "Tunnel Remote Power | Portal Step-up & Segmented Step-down | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/",
+  "lang": "en",
+  "title": "Tunnel Remote Power Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/headend/",
+  "lang": "en",
+  "title": "Head-end Generation – Tunnel Remote Power Equipment | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/headend/power-generator.html",
+  "lang": "en",
+  "title": "Remote Feeding Power Generator ZGY-SG | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/headend/modular-rack.html",
+  "lang": "en",
+  "title": "Modular Remote Power Rack ZGY-RM | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/transmission/",
+  "lang": "en",
+  "title": "Line Transmission & Isolation – Tunnel Remote Power Equipment | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/transmission/outdoor-isolation-converter.html",
+  "lang": "en",
+  "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/terminal/",
+  "lang": "en",
+  "title": "Terminal Conversion & Distribution – Tunnel Remote Power Equipment | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
+  "lang": "en",
+  "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/terminal/remote-terminal.html",
+  "lang": "en",
+  "title": "Remote Feeding System Terminal ZGY-RT | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/outdoor/",
+  "lang": "en",
+  "title": "Outdoor Cabinets & Power Modules – Tunnel Remote Power Equipment | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
+  "lang": "en",
+  "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/outdoor/integrated-outdoor-cabinet.html",
+  "lang": "en",
+  "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/outdoor/smart-distribution-cabinet.html",
+  "lang": "en",
+  "title": "Integrated Intelligent Distribution & Remote Power Cabinet ZGY-PD | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/products/outdoor/cast-aluminum-module.html",
+  "lang": "en",
+  "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/solutions/",
+  "lang": "en",
+  "title": "Tunnel Remote Power Solutions by Application | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/solutions/highway-tunnel.html",
+  "lang": "en",
+  "title": "Highway & Extra-long Tunnel Remote Power | Tunnel Remote Power Solution | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/solutions/rail-metro-tunnel.html",
+  "lang": "en",
+  "title": "Railway & Metro Tunnel Remote Power | Tunnel Remote Power Solution | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/solutions/utility-tunnel.html",
+  "lang": "en",
+  "title": "Urban Utility Tunnel & Underground Space Remote Power | Tunnel Remote Power Solution | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/solutions/tunnel-retrofit.html",
+  "lang": "en",
+  "title": "Tunnel Retrofit & Capacity Upgrade Remote Power | Tunnel Remote Power Solution | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/selection/guide.html",
+  "lang": "en",
+  "title": "Tunnel Remote Power Sizing Guide – Five Steps to Select a System | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/selection/voltage-drop.html",
+  "lang": "en",
+  "title": "Remote Power Voltage Drop Calculator | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/selection/compare.html",
+  "lang": "en",
+  "title": "DC Remote Power vs AC Remote Power vs Local Supply | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/selection/principle.html",
+  "lang": "en",
+  "title": "How DC Remote Power Works – System Principle | Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/selection/faq.html",
+  "lang": "en",
+  "title": "Tunnel Remote Power FAQ – Frequently Asked Questions | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/cases/",
+  "lang": "en",
+  "title": "Tunnel Remote Power Project Reference Templates | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/cases/highway-tunnel.html",
+  "lang": "en",
+  "title": "Tunnel Remote Power Case Reference: Highway Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/cases/utility-tunnel.html",
+  "lang": "en",
+  "title": "Tunnel Remote Power Case Reference: Utility Tunnel Remote Power | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/support/downloads.html",
+  "lang": "en",
+  "title": "Tunnel Remote Power Technical Downloads – Selection Manuals & Datasheets | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/support/installation.html",
+  "lang": "en",
+  "title": "Tunnel Remote Power Installation & Commissioning Guide | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/support/inquiry-checklist.html",
+  "lang": "en",
+  "title": "Request a Tunnel Remote Power Quote – Six Inputs for a Fast Proposal | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/about/",
+  "lang": "en",
+  "title": "About NH POWER – Tunnel Remote Power Manufacturer | Jinan Nenghua",
+  "type": ""
+ },
+ {
+  "rel": "en/about/factory.html",
+  "lang": "en",
+  "title": "NH POWER Factory – Manufacturing & Testing | Tunnel Remote Power",
+  "type": ""
+ },
+ {
+  "rel": "en/contact/",
+  "lang": "en",
+  "title": "Contact NH POWER – Tunnel Remote Power Engineering & Sales",
+  "type": ""
+ },
+ {
+  "rel": "en/news/",
+  "lang": "en",
+  "title": "Tunnel Remote Power News & Technical Insights | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/news/voltage-drop/",
+  "lang": "en",
+  "title": "How to calculate voltage drop on a 300–400 V D | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/news/rfq-checklist/",
+  "lang": "en",
+  "title": "Five inputs every remote power RFQ should incl | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/news/dc-vs-local-ac/",
+  "lang": "en",
+  "title": "DC remote power vs local AC connections for sc | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/news/ip65-vs-ip67/",
+  "lang": "en",
+  "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/news/spd-and-earthing/",
+  "lang": "en",
+  "title": "Designing surge protection and earthing for lo | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "en/news/commissioning/",
+  "lang": "en",
+  "title": "A practical checklist for remote power commiss | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "privacy/",
+  "lang": "zh",
+  "title": "隐私政策_能华机电",
+  "type": ""
+ },
+ {
+  "rel": "en/privacy/",
+  "lang": "en",
+  "title": "Privacy Policy | NH POWER",
+  "type": ""
+ },
+ {
+  "rel": "sitemap/",
+  "lang": "zh",
+  "title": "网站地图_能华机电",
+  "type": ""
+ },
+ {
+  "rel": "en/sitemap/",
+  "lang": "en",
+  "title": "Tunnel Remote Power Site Map – All Pages | NH POWER",
+  "type": ""
+ }
+]
