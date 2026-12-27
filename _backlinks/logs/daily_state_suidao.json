@@ -8,9 +8,10 @@
       "at": "2026-12-27T12:33:52+08:00"
     },
     "meweblink": {
-      "status": "failed",
-      "detail": "异常: Session.request() got an unexpected keyword argument 'session'",
-      "at": "2026-12-27T12:30:46+08:00"
+      "status": "published",
+      "url": "https://meweblink.com/site/16004-suidao-nhpwr-com/",
+      "detail": "MeWebLink 自动审核通过并已收录",
+      "at": "2026-12-27T12:34:18+08:00"
     },
     "chipjourney": {
       "status": "failed",
@@ -46,5 +47,5 @@
     ],
     "access_token": "d5d7e9e2dee572f3b5e53fa7cb559e7ca1b587b48d55d5fdcd2db7885e69"
   },
-  "updated_at": "2026-12-27T12:33:52+08:00"
+  "updated_at": "2026-12-27T12:34:18+08:00"
 }
