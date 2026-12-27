@@ -13,7 +13,7 @@
    },
    {
     "q": "隧道远供最长能供多远？",
-    "a": "300–400 V 直流母线在合理截面下可覆盖 3–20 km；特长隧道应按洞口到洞内最远点分段核算，必要时在洞内中继升压或增设分段电源。"
+    "a": "400–1500 V 直流母线在合理截面下可覆盖 3–20 km；特长隧道应按洞口到洞内最远点分段核算，必要时在洞内中继升压或增设分段电源。"
    },
    {
     "q": "既有隧道改造需要停电吗？",
@@ -31,7 +31,7 @@
    },
    {
     "q": "How long can a tunnel remote power system reach?",
-    "a": "A 300–400 V DC bus can cover 3–20 km with a properly sized cable. Extra-long tunnels should be calculated section by section, with intermediate step-up or additional section supplies if needed."
+    "a": "A 400–1500 V DC bus can cover 3–20 km with a properly sized cable. Extra-long tunnels should be calculated section by section, with intermediate step-up or additional section supplies if needed."
    },
    {
     "q": "Does a tunnel retrofit require a shutdown?",
