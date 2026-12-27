@@ -14,9 +14,10 @@
       "at": "2026-12-27T12:34:18+08:00"
     },
     "chipjourney": {
-      "status": "failed",
-      "detail": "异常: Session.request() got an unexpected keyword argument 'session'",
-      "at": "2026-12-27T12:31:11+08:00"
+      "status": "submitted",
+      "url": "https://chipjourney.com/directory/",
+      "detail": "ChipJourney 已收件，等待自动安全检查后收录",
+      "at": "2026-12-27T12:34:43+08:00"
     },
     "zearches": {
       "status": "failed",
@@ -47,5 +48,5 @@
     ],
     "access_token": "d5d7e9e2dee572f3b5e53fa7cb559e7ca1b587b48d55d5fdcd2db7885e69"
   },
-  "updated_at": "2026-12-27T12:34:18+08:00"
+  "updated_at": "2026-12-27T12:34:43+08:00"
 }
