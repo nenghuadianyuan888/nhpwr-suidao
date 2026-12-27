@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/隧道远距离供电询价要提供哪些参数6项资料清单--Nenghua-Tunnel-Remote-Power-12-27",
-      "detail": "今日 Telegraph 页面已发布，跳过",
-      "at": "2026-12-27T12:35:10+08:00"
+      "url": "https://telegra.ph/隧道远距离供电询价要提供哪些参数6项资料清单--Nenghua-Tunnel-Remote-Power-12-27-2",
+      "detail": "Telegraph 新页面已发布，指向 https://suidao.nhpwr.com/news/daily-20261227-10/",
+      "at": "2026-12-28T00:04:19+08:00"
     },
     "quukke": {
       "status": "published",
@@ -87,9 +87,16 @@
         "title": "隧道远距离供电：询价要提供哪些参数？6项资料清单 | Nenghua Tunnel Remote Power",
         "target": "https://suidao.nhpwr.com/news/daily-20261227-10/",
         "at": "2026-12-27T12:31:40+08:00"
+      },
+      {
+        "date": "2026-12-28",
+        "url": "https://telegra.ph/隧道远距离供电询价要提供哪些参数6项资料清单--Nenghua-Tunnel-Remote-Power-12-27-2",
+        "title": "隧道远距离供电：询价要提供哪些参数？6项资料清单 | Nenghua Tunnel Remote Power",
+        "target": "https://suidao.nhpwr.com/news/daily-20261227-10/",
+        "at": "2026-12-28T00:04:19+08:00"
       }
     ],
     "access_token": "d5d7e9e2dee572f3b5e53fa7cb559e7ca1b587b48d55d5fdcd2db7885e69"
   },
-  "updated_at": "2026-12-27T12:35:11+08:00"
+  "updated_at": "2026-12-28T00:04:19+08:00"
 }
