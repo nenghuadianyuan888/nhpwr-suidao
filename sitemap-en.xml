@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://suidao.nhpwr.com/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/headend/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/headend/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/headend/power-generator.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/headend/power-generator.html"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/headend/modular-rack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/headend/modular-rack.html"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/transmission/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/transmission/"/>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/transmission/outdoor-isolation-converter.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/transmission/outdoor-isolation-converter.html"/>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/terminal/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/terminal/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/terminal/intelligent-conversion-cabinet.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html"/>
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/terminal/remote-terminal.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/terminal/remote-terminal.html"/>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/outdoor/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/outdoor/"/>
@@ -101,7 +101,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/outdoor/smart-outdoor-cabinet.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html"/>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/outdoor/integrated-outdoor-cabinet.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html"/>
@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/outdoor/smart-distribution-cabinet.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/outdoor/smart-distribution-cabinet.html"/>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/products/outdoor/cast-aluminum-module.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/products/outdoor/cast-aluminum-module.html"/>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/solutions/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/solutions/"/>
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/solutions/highway-tunnel.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/solutions/highway-tunnel.html"/>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/solutions/rail-metro-tunnel.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/solutions/rail-metro-tunnel.html"/>
@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/solutions/utility-tunnel.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/solutions/utility-tunnel.html"/>
@@ -173,7 +173,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/solutions/tunnel-retrofit.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/solutions/tunnel-retrofit.html"/>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/selection/guide.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/selection/guide.html"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/selection/voltage-drop.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/selection/voltage-drop.html"/>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/selection/compare.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/selection/compare.html"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/selection/principle.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.82</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/selection/principle.html"/>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/selection/faq.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/selection/faq.html"/>
@@ -227,7 +227,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/cases/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/cases/"/>
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/cases/highway-tunnel.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/cases/highway-tunnel.html"/>
@@ -245,7 +245,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/cases/utility-tunnel.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/cases/utility-tunnel.html"/>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/support/downloads.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/support/downloads.html"/>
@@ -263,7 +263,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/support/installation.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/support/installation.html"/>
@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/support/inquiry-checklist.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/support/inquiry-checklist.html"/>
@@ -281,7 +281,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/about/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/about/"/>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/about/factory.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/about/factory.html"/>
@@ -299,7 +299,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/contact/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/contact/"/>
@@ -308,7 +308,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/news/"/>
@@ -317,43 +317,43 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/voltage-drop/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/rfq-checklist/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/dc-vs-local-ac/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/ip65-vs-ip67/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/spd-and-earthing/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/news/commissioning/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.55</priority>
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/privacy/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/privacy/"/>
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://suidao.nhpwr.com/en/sitemap/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://suidao.nhpwr.com/sitemap/"/>
