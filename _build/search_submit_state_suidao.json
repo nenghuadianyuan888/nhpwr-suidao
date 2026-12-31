@@ -3,13 +3,13 @@
  "last_skip": "SKIP search submit: https://suidao.nhpwr.com/suidao20261227nhpwrindexnow02.txt not live yet (HTTP 0)",
  "full_indexnow_at": "2026-12-27 09:50:59 +0800",
  "full_indexnow_count": 5201,
- "bing_sitemap_ping_at": "2026-12-31 18:48:20 +0800",
- "google_sitemap_ping_at": "2026-12-31 18:48:20 +0800",
+ "bing_sitemap_ping_at": "2026-12-31 21:08:14 +0800",
+ "google_sitemap_ping_at": "2026-12-31 21:08:15 +0800",
  "last_run": {
-  "at": "2026-12-31 18:48:20 +0800",
+  "at": "2026-12-31 21:08:14 +0800",
   "site": "suidao",
   "host": "suidao.nhpwr.com",
-  "url_count": 6269,
+  "url_count": 16436,
   "bing_sitemap_ping": [
    {
     "sitemap": "https://suidao.nhpwr.com/sitemap.xml",
