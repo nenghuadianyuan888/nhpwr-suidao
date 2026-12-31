@@ -1,0 +1,33 @@
+[
+ {
+  "site": "suidao",
+  "date": "2027-01-01",
+  "urls": [
+   "https://suidao.nhpwr.com/news/daily-20270101-10/",
+   "https://suidao.nhpwr.com/news/daily-20270101-09/",
+   "https://suidao.nhpwr.com/news/daily-20270101-08/",
+   "https://suidao.nhpwr.com/news/daily-20270101-07/",
+   "https://suidao.nhpwr.com/news/daily-20270101-06/",
+   "https://suidao.nhpwr.com/news/daily-20270101-05/",
+   "https://suidao.nhpwr.com/news/daily-20270101-04/",
+   "https://suidao.nhpwr.com/news/daily-20270101-03/",
+   "https://suidao.nhpwr.com/news/daily-20270101-02/",
+   "https://suidao.nhpwr.com/news/daily-20270101-01/",
+   "https://suidao.nhpwr.com/news/"
+  ],
+  "host": "suidao.nhpwr.com",
+  "run_at": "2026-12-31 18:58:21 +0800",
+  "results": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "status": 200,
+    "body": ""
+   }
+  ]
+ }
+]
