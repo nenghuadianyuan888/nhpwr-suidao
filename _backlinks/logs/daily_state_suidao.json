@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/城市管廊隧道供配电厂家怎么选资质案例与交付核验清单--Nenghua-Tunnel-Remote-Power-01-01",
-      "detail": "Telegraph 新页面已发布，指向 https://suidao.nhpwr.com/news/daily-20270101-10/",
-      "at": "2027-01-01T16:54:07+08:00"
+      "url": "https://telegra.ph/城市管廊隧道机电远供日常怎么维护月度与季度巡检清单--Nenghua-Tunnel-Remote-Power-01-02",
+      "detail": "Telegraph 新页面已发布，指向 https://suidao.nhpwr.com/news/daily-20270102-10/",
+      "at": "2027-01-02T16:29:25+08:00"
     },
     "quukke": {
       "status": "published",
@@ -350,9 +350,16 @@
         "title": "城市管廊隧道供配电厂家怎么选？资质、案例与交付核验清单 | Nenghua Tunnel Remote Power",
         "target": "https://suidao.nhpwr.com/news/daily-20270101-10/",
         "at": "2027-01-01T16:54:07+08:00"
+      },
+      {
+        "date": "2027-01-02",
+        "url": "https://telegra.ph/城市管廊隧道机电远供日常怎么维护月度与季度巡检清单--Nenghua-Tunnel-Remote-Power-01-02",
+        "title": "城市管廊隧道机电远供日常怎么维护？月度与季度巡检清单 | Nenghua Tunnel Remote Power",
+        "target": "https://suidao.nhpwr.com/news/daily-20270102-10/",
+        "at": "2027-01-02T16:29:25+08:00"
       }
     ],
     "access_token": "d5d7e9e2dee572f3b5e53fa7cb559e7ca1b587b48d55d5fdcd2db7885e69"
   },
-  "updated_at": "2027-01-01T16:54:09+08:00"
+  "updated_at": "2027-01-02T16:29:25+08:00"
 }
